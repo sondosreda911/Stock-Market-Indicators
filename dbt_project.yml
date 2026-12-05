@@ -1,0 +1,22 @@
+name: stock_market_dbt
+version: '1.0'
+config-version: 2
+
+profile: jaffle_shop
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  stock_market_dbt:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table

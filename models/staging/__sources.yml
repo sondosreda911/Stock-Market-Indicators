@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: stock_market
+    database: STOCK_MARKET_DB
+    schema: ANALYTICS
+    description: Stock market indicators source data
+
+    tables:
+      - name: stock_indicators
+        identifier: STOCK_INDICATORS
+        description: Daily stock prices and calculated technical indicators

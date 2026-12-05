@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: fct_stock_indicators
+    description: Final incremental table of daily stock indicators. Merges on TICKER and TRADE_DATE.
+    columns:
+      - name: TICKER
+        data_tests:
+          - not_null
+      - name: TRADE_DATE
+        data_tests:
+          - not_null

@@ -1,0 +1,10 @@
+# dbt generated files
+dbt_packages/
+dbt_internal_packages/
+logs/
+target/
+
+# Local credentials and environment files
+.env
+.env.*
+profiles.yml
